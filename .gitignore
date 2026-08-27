@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# macOS
+.DS_Store
+
+# harness-uuid runtime artifacts (anchored: src/harness_uuid/corpus/ is source, not an artifact)
+/corpus/
+/calib/distributions.json
+/data_probe/
+.env
+
+# Everything under data/ is generated -- except the two released item files, which are the
+# frozen v1 question set. The sessions they index are a release asset, not a repo file.
+/data/*
+!/data/items/
+/data/items/*
+!/data/items/backref.jsonl
+!/data/items/truncation.jsonl
